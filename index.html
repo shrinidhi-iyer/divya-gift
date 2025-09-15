@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Happy Birthday Divya! 🎉</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            height: 100%;
+            overflow: hidden;
+            position: fixed;
+            width: 100%;
+            touch-action: manipulation;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: 
+                radial-gradient(circle at 20% 80%, #ff6b9d 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, #c44569 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, #f8b500 0%, transparent 50%),
+                linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%);
+            background-size: 300% 300%;
+            animation: birthdayGradient 10s ease infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        @keyframes birthdayGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        body::before {
+            content: '🎈 🎂 🎉 🎁 🌟 💖 🎵 ✨ 🥳 🎊';
+            position: fixed;
+            top: -50px;
+            left: 0;
+            width: 100%;
+            font-size: 20px;
+            animation: floatingParticles 20s linear infinite;
+            z-index: 1;
+            opacity: 0.3;
+            white-space: nowrap;
+        }
+
+        @keyframes floatingParticles {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            position: relative;
+            width: 100%;
+            padding: 15px;
+            z-index: 2;
+        }
+
+        .gift-box {
+            width: min(220px, 80vw);
+            height: min(220px, 80vw);
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            border-radius: 20px;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 
+                0 0 0 6px rgba(255, 255, 255, 0.1),
+                0 0 0 12px rgba(255, 255, 255, 0.05),
+                0 20px 40px rgba(0,0,0,0.3);
+            animation: giftPulse 3s ease-in-out infinite;
+            touch-action: manipulation;
+        }
+
+        @keyframes giftPulse {
+            0%, 100% { 
+                transform: translateY(0px) scale(1);
+                box-shadow: 
+                    0 0 0 6px rgba(255, 255, 255, 0.1),
+                    0 0 0 12px rgba(255, 255, 255, 0.05),
+                    0 20px 40px rgba(0,0,0,0.3);
+            }
+            50% { 
+                transform: translateY(-10px) scale(1.05);
+                box-shadow: 
+                    0 0 0 10px rgba(255, 255, 255, 0.2),
+                    0 0 0 20px rgba(255, 255, 255, 0.1),
+                    0 30px 60px rgba(0,0,0,0.4);
+            }
+        }
+
+        .gift-box:active {
+            transform: scale(0.95);
+        }
+
+        .gift-bow {
+            width: min(70px, 22vw);
+            height: min(70px, 22vw);
+            background: radial-gradient(circle, #ff6b6b, #e55656);
+            border-radius: 50%;
+            position: absolute;
+            top: min(-25px, -8vw);
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6);
+            animation: bowShine 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes bowShine {
+            0% { box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6); }
+            100% { box-shadow: 0 6px 20px rgba(255, 107, 107, 0.9), 0 0 15px rgba(255, 107, 107, 0.4); }
+        }
+
+        .gift-bow::before,
+        .gift-bow::after {
+            content: '';
+            width: min(35px, 11vw);
+            height: min(45px, 14vw);
+            background: linear-gradient(135deg, #ff6b6b, #ff5252);
+            border-radius: 18px 18px 6px 6px;
+            position: absolute;
+            top: min(12px, 4vw);
+        }
+
+        .gift-bow::before {
+            left: min(-30px, -9vw);
+            transform: rotate(-25deg);
+        }
+
+        .gift-bow::after {
+            right: min(-30px, -9vw);
+            transform: rotate(25deg);
+        }
+
+        .gift-ribbon {
+            width: min(25px, 8vw);
+            height: 100%;
+            background: linear-gradient(180deg, #ff6b6b, #e55656, #ff6b6b);
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: inset 0 0 12px rgba(0,0,0,0.2);
+        }
+
+        .gift-text {
+            position: absolute;
+            bottom: min(-80px, -25vw);
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: clamp(16px, 4.5vw, 20px);
+            font-weight: bold;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+            animation: textGlow 2s ease-in-out infinite alternate;
+            text-align: center;
+            width: 100%;
+            max-width: 300px;
+            background: rgba(255,255,255,0.1);
+            padding: 8px 15px;
+            border-radius: 20px;
+            backdrop-filter: blur(8px);
+        }
+
+        @keyframes textGlow {
+            0% { text-shadow: 2px 2px 5px rgba(0,0,0,0.7); }
+            100% { text-shadow: 2px 2px 5px rgba(0,0,0,0.7), 0 0 15px rgba(255,255,255,0.5); }
+        }
+
+        .games-section {
+            display: none;
+            text-align: center;
+            color: white;
+            width: 100%;
+            max-width: 400px;
+            padding: 0 15px;
+        }
+
+        .birthday-header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 20px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+            animation: headerPulse 1s ease-out;
+        }
+
+        @keyframes headerPulse {
+            0% { opacity: 0; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        .birthday-header h2 {
+            font-size: clamp(18px, 5.5vw, 26px);
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .games-btn {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad0c4, #ff9a9e);
+            background-size: 300% 300%;
+            color: white;
+            padding: 16px 25px;
+            border: none;
+            border-radius: 45px;
+            font-size: clamp(16px, 4vw, 18px);
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            animation: btnFloat 3s ease-in-out infinite;
+            margin: 10px 6px;
+            width: calc(100% - 12px);
+            max-width: 350px;
+            touch-action: manipulation;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            position: relative;
+            overflow: hidden;
+            min-height: 54px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .games-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .games-btn:hover::before {
+            left: 100%;
+        }
+
+        @keyframes btnFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+
+        .games-btn:active {
+            transform: scale(0.95);
+            box-shadow: 0 3px 12px rgba(0,0,0,0.4);
+        }
+
+        .games-btn:nth-child(2) { animation-delay: 0.2s; }
+        .games-btn:nth-child(3) { animation-delay: 0.4s; }
+        .games-btn:nth-child(4) { animation-delay: 0.6s; }
+
+        .game-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 30% 70%, rgba(255, 107, 157, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 70% 30%, rgba(196, 69, 105, 0.3) 0%, transparent 50%),
+                rgba(0,0,0,0.8);
+            z-index: 1000;
+            overflow: hidden;
+            backdrop-filter: blur(5px);
+        }
+
+        .game-container {
+            position: relative;
+            width: 96%;
+            max-width: 850px;
+            height: 92vh;
+            margin: 4vh auto;
+            background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(255,255,255,0.85));
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+            display: flex;
+            flex-direction: column;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+
+        .game-header {
+            background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+            background-size: 200% 200%;
+            animation: headerShimmer 3s ease-in-out infinite;
+            color: white;
+            padding: 18px;
+            text-align: center;
+            font-size: clamp(16px, 4.5vw, 22px);
+            font-weight: bold;
+            flex-shrink: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        @keyframes headerShimmer {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .game-content {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 0;
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+        }
+
+        .exit-btn {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: linear-gradient(135deg, #ff6b6b, #ff5252);
+            color: white;
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            z-index: 10;
+            box-shadow: 0 3px 12px rgba(255, 107, 107, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .exit-btn:active {
+            transform: scale(0.9);
+        }
+
+        .game-stats {
+            position: absolute;
+            top: 60px;
+            left: 15px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(255,255,255,0.7));
+            padding: 10px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            color: #333;
+            font-size: clamp(13px, 3.5vw, 15px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+            backdrop-filter: blur(10px);
+            max-width: 80%;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* Cake Cutting Game Styles */
+        .cake-game {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            border-radius: 12px;
+            background: linear-gradient(180deg, #ffecd2, #fcb69f);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .birthday-cake {
+            position: relative;
+            width: min(250px, 75vw);
+            height: min(270px, 80vw);
+            cursor: crosshair;
+            touch-action: none;
+        }
+
+        .cake-layer {
+            position: absolute;
+            border-radius: 40px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+
+        .cake-layer-1 {
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(135deg, #d4a574, #c4915c);
+        }
+
+        .cake-layer-2 {
+            bottom: 85px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 85px;
+            background: linear-gradient(135deg, #f4a261, #e76f51);
+        }
+
+        .cake-layer-3 {
+            bottom: 155px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60%;
+            height: 70px;
+            background: linear-gradient(135deg, #e9c46a, #f4a261);
+        }
+
+        .candle {
+            position: absolute;
+            width: 7px;
+            height: 35px;
+            background: linear-gradient(180deg, #ffeb3b, #ffc107);
+            border-radius: 3px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+
+        .candle::before {
+            content: '';
+            position: absolute;
+            top: -7px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 9px;
+            height: 7px;
+            background: radial-gradient(circle, #ff5722, #ff9800);
+            border-radius: 50%;
+            animation: flicker 1.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes flicker {
+            0% { transform: translateX(-50%) scale(1); opacity: 1; }
+            100% { transform: translateX(-50%) scale(1.2); opacity: 0.8; }
+        }
+
+        .cut-line {
+            position: absolute;
+            background: linear-gradient(90deg, #ff1744, #f50057);
+            height: 3px;
+            border-radius: 2px;
+            box-shadow: 0 0 8px rgba(255, 23, 68, 0.6);
+            animation: cutGlow 0.5s ease-out;
+            z-index: 10;
+        }
+
+        @keyframes cutGlow {
+            0% { opacity: 0; transform: scale(0); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        .cake-slice {
+            position: absolute;
+            opacity: 0;
+            animation: sliceReveal 0.8s ease-out forwards;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        @keyframes sliceReveal {
+            0% { opacity: 0; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        .wish-popup {
+            position: absolute;
+            background: linear-gradient(135deg, #ff6b9d, #c44569);
+            color: white;
+            padding: 12px 16px;
+            border-radius: 20px;
+            font-size: clamp(13px, 3.5vw, 15px);
+            font-weight: bold;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+            z-index: 20;
+            animation: wishPop 2.5s ease-out forwards;
+            max-width: 220px;
+            text-align: center;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        @keyframes wishPop {
+            0% { opacity: 0; transform: translateX(-50%) translateY(15px) scale(0.8); }
+            20% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+            80% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+            100% { opacity: 0; transform: translateX(-50%) translateY(-15px) scale(0.8); }
+        }
+
+        /* Memory Game Styles */
+        .memory-game {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            max-width: 350px;
+            width: 100%;
+            padding: 15px;
+        }
+
+        .memory-card {
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: clamp(16px, 5vw, 24px);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            transform-style: preserve-3d;
+            position: relative;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .memory-card.flipped {
+            transform: rotateY(180deg);
+        }
+
+        .memory-card.matched {
+            background: linear-gradient(135deg, #4ecdc4, #45b7d1);
+            animation: matchPulse 0.6s ease-out;
+        }
+
+        @keyframes matchPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .memory-card .card-front,
+        .memory-card .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+        }
+
+        .memory-card .card-back {
+            background: linear-gradient(135deg, #ff9a9e, #fecfef);
+            transform: rotateY(180deg);
+        }
+
+        /* Birthday Message */
+        .birthday-message {
+            display: none;
+            text-align: center;
+            color: white;
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px 20px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.15), rgba(255,255,255,0.05));
+            border-radius: 22px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            animation: messageReveal 1s ease-out;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        @keyframes messageReveal {
+            0% { opacity: 0; transform: translateY(25px) scale(0.9); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .birthday-message h2 {
+            font-size: clamp(22px, 6vw, 32px);
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #ff6b6b, #4ecdc4, #feca57);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: none;
+            animation: titleShine 3s ease-in-out infinite;
+        }
+
+        @keyframes titleShine {
+            0%, 100% { filter: brightness(1); }
+            50% { filter: brightness(1.3); }
+        }
+
+        .birthday-message p {
+            font-size: clamp(15px, 3.8vw, 17px);
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .feedback-question {
+            font-size: clamp(16px, 4.5vw, 20px);
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .feedback-btn {
+            background: linear-gradient(135deg, #ff6b6b, #4ecdc4, #feca57);
+            background-size: 300% 300%;
+            animation: btnGradient 3s ease infinite;
+            color: white;
+            border: none;
+            padding: 13px 20px;
+            margin: 6px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: clamp(13px, 3.5vw, 15px);
+            font-weight: bold;
+            transition: all 0.3s ease;
+            min-width: 120px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            min-height: 44px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes btnGradient {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .feedback-btn:active {
+            transform: scale(0.95);
+            box-shadow: 0 3px 12px rgba(0,0,0,0.4);
+        }
+
+        .feedback-response {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.2), rgba(255,255,255,0.1));
+            font-size: clamp(15px, 3.8vw, 17px);
+            display: none;
+            line-height: 1.5;
+            border: 1px solid rgba(255,255,255,0.2);
+            backdrop-filter: blur(8px);
+        }
+
+        .game-over {
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(255,255,255,0.7));
+            border-radius: 18px;
+            margin: 15px 0;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+        }
+
+        .game-over h3 {
+            font-size: clamp(20px, 5.5vw, 26px);
+            margin-bottom: 15px;
+            color: #333;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .play-again-btn {
+            background: linear-gradient(135deg, #4ecdc4, #45b7d1);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 22px;
+            font-size: clamp(13px, 3.5vw, 15px);
+            font-weight: bold;
+            cursor: pointer;
+            margin: 6px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            min-height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .play-again-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* Effects */
+        .confetti {
+            position: fixed;
+            width: 8px;
+            height: 8px;
+            animation: confettiFall 3s linear infinite;
+            z-index: 50;
+        }
+
+        .birthday-pop {
+            position: fixed;
+            font-size: clamp(20px, 5.5vw, 28px);
+            animation: popUp 2s ease-out forwards;
+            pointer-events: none;
+            z-index: 100;
+        }
+
+        @keyframes popUp {
+            0% { transform: scale(0) rotate(0deg); opacity: 0; }
+            50% { transform: scale(1.5) rotate(180deg); opacity: 1; }
+            100% { transform: scale(1) rotate(360deg); opacity: 0; }
+        }
+
+        @keyframes confettiFall {
+            to { transform: translateY(100vh) rotate(360deg); }
+        }
+
+        /* Mobile-specific optimizations */
+        @media (max-width: 480px) {
+            .container { padding: 10px; }
+            .game-container { 
+                margin: 2vh auto; 
+                height: 96vh;
+                width: 98%;
+                border-radius: 18px;
+            }
+            .birthday-message { 
+                padding: 20px 15px; 
+                margin: 0 10px;
+            }
+            .memory-game { 
+                grid-template-columns: repeat(3, 1fr); 
+                max-width: 280px;
+                gap: 8px;
+            }
+            .birthday-cake { 
+                width: min(200px, 70vw); 
+                height: min(220px, 75vw); 
+            }
+            .games-btn {
+                padding: 14px 20px;
+                margin: 8px 4px;
+                width: calc(100% - 8px);
+            }
+            .game-content {
+                padding: 15px;
+            }
+            .game-header {
+                padding: 15px;
+            }
+            .exit-btn {
+                width: 32px;
+                height: 32px;
+                font-size: 16px;
+            }
+            .game-stats {
+                top: 55px;
+                left: 12px;
+                padding: 8px 12px;
+                font-size: 12px;
+            }
+        }
+
+        @media (max-height: 600px) {
+            .game-container { 
+                height: 96vh; 
+                margin: 2vh auto;
+            }
+            .birthday-message {
+                padding: 15px;
+            }
+            .birthday-message p {
+                margin-bottom: 12px;
+                line-height: 1.5;
+            }
+            .feedback-btn {
+                padding: 10px 15px;
+                margin: 4px;
+            }
+        }
+
+        @media (orientation: landscape) and (max-height: 500px) {
+            .gift-box { 
+                width: min(160px, 45vw); 
+                height: min(160px, 45vw); 
+            }
+            .birthday-header { 
+                padding: 15px; 
+                margin-bottom: 15px; 
+            }
+            .games-btn {
+                padding: 10px 15px;
+                min-height: 44px;
+            }
+            .game-container {
+                height: 98vh;
+                margin: 1vh auto;
+            }
+        }
+
+        /* Prevent animations for users who prefer reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Gift Box Section -->
+        <div class="gift-box" id="giftBox">
+            <div class="gift-bow"></div>
+            <div class="gift-ribbon"></div>
+            <div class="gift-text">🎁 Tap to open your birthday surprise! 🎁</div>
+        </div>
+
+        <!-- Games Section -->
+        <div class="games-section" id="gamesSection">
+            <div class="birthday-header">
+                <h2>🎉 Happy Birthday Divya! 🎉</h2>
+                <p>Let's celebrate with some fun games!</p>
+            </div>
+            <button class="games-btn" id="cakeGameBtn">🎂 Cut the Birthday Cake!</button>
+            <button class="games-btn" id="memoryGameBtn">🧠 Birthday Memory Challenge</button>
+            <button class="games-btn" id="quizGameBtn">🎯 Fun Birthday Quiz</button>
+        </div>
+
+        <!-- Birthday Message -->
+        <div class="birthday-message" id="birthdayMessage">
+            <h2>Happy Birthday, Dear Divya! 🎉</h2>
+            <p>
+                On this incredibly special day, I want you to know how grateful I am to have you in my life, Divya! 
+                You bring so much joy, laughter, and love wherever you go. Your friendship means 
+                the world to me, and I'm so lucky to share all these amazing memories with you.
+            </p>
+            <p>
+                May this new year of your life be filled with endless adventures, beautiful moments, 
+                and all the happiness you deserve. You're not just getting older, you're getting 
+                more awesome every single day! 🌟
+            </p>
+            <div class="feedback-question">Did you enjoy the birthday games? 💝</div>
+            <div>
+                <button class="feedback-btn" onclick="showFeedback(true)">Yes, I loved them! 💖</button>
+                <button class="feedback-btn" onclick="showFeedback(false)">They were fun! 😊</button>
+            </div>
+            <div style="margin-top: 12px;">
+                <button class="feedback-btn" onclick="goBackToGames()">Play More Games! 🎮</button>
+                <button class="feedback-btn" onclick="goBack()">Start Over 🔄</button>
+            </div>
+            
+            <div class="feedback-response" id="feedbackResponse"></div>
+        </div>
+    </div>
+
+    <!-- Game Modal -->
+    <div class="game-modal" id="gameModal">
+        <div class="game-container">
+            <div class="game-header" id="gameHeader">🎮 Game Time!</div>
+            <button class="exit-btn" id="exitBtn">×</button>
+            <div class="game-stats" id="gameStats">Ready to play!</div>
+            
+            <div class="game-content" id="gameContent">
+                <!-- Games will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Game variables
+        let currentGame = '';
+        let cakeScore = 0;
+        let cakeSlices = 0;
+        let targetSlices = 8;
+        let cakeTimer = 45;
+        let cakeInterval = null;
+        
+        let memoryCards = [];
+        let memoryFlippedCards = [];
+        let memoryMatches = 0;
+        let memoryMoves = 0;
+        
+        let quizScore = 0;
+        let currentQuestion = 0;
+
+        const birthdayWishes = [
+            "May all your dreams come true! ✨",
+            "Wishing you endless happiness! 💖",
+            "Here's to another amazing year! 🎉",
+            "You deserve all the joy in the world! 🌟",
+            "May your day be filled with laughter! 😄",
+            "Celebrating the wonderful person you are! 💕",
+            "Another year of being absolutely amazing! 🎂",
+            "May this year bring you everything you wish for! 🌈"
+        ];
+
+        // Prevent scrolling and zooming
+        document.addEventListener('touchmove', function(e) {
+            if (e.scale !== 1) {
+                e.preventDefault();
+            }
+        }, { passive: false });
+
+        document.addEventListener('gesturestart', function(e) {
+            e.preventDefault();
+        });
+
+        // Handle orientation changes
+        function handleResize() {
+            const container = document.querySelector('.container');
+            container.style.height = window.innerHeight + 'px';
+            
+            // Adjust game container height for mobile
+            if (window.innerHeight < 600) {
+                document.querySelector('.game-container').style.height = '96vh';
+            }
+        }
+
+        window.addEventListener('resize', handleResize);
+        window.addEventListener('orientationchange', handleResize);
+        
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', function() {
+            handleResize();
+        });
+
+        // Gift box click handler
+        document.getElementById('giftBox').addEventListener('click', function(e) {
+            e.preventDefault();
+            createConfetti();
+            createBirthdayPops();
+            
+            setTimeout(() => {
+                document.getElementById('giftBox').style.display = 'none';
+                document.getElementById('gamesSection').style.display = 'block';
+            }, 500);
+        });
+
+        // Game button handlers
+        document.getElementById('cakeGameBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            startCakeGame();
+        });
+
+        document.getElementById('memoryGameBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            startMemoryGame();
+        });
+
+        document.getElementById('quizGameBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            startQuizGame();
+        });
+
+        // Exit button click handler
+        document.getElementById('exitBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            exitGame();
+        });
+
+        function exitGame() {
+            if (cakeInterval) clearInterval(cakeInterval);
+            
+            document.getElementById('gameModal').style.display = 'none';
+            document.getElementById('gamesSection').style.display = 'none';
+            document.getElementById('birthdayMessage').style.display = 'block';
+            
+            resetAllGames();
+        }
+
+        function resetAllGames() {
+            cakeScore = 0;
+            cakeSlices = 0;
+            cakeTimer = 45;
+            memoryMatches = 0;
+            memoryMoves = 0;
+            quizScore = 0;
+            currentQuestion = 0;
+            memoryFlippedCards = [];
+            currentGame = '';
+        }
+
+        // Cake Cutting Game
+        function startCakeGame() {
+            currentGame = 'cake';
+            cakeScore = 0;
+            cakeSlices = 0;
+            cakeTimer = 45;
+            
+            document.getElementById('gameHeader').textContent = '🎂 Cut the Birthday Cake!';
+            document.getElementById('gameStats').textContent = `Slices: ${cakeSlices}/${targetSlices} | Time: ${cakeTimer}s | Score: ${cakeScore}`;
+            document.getElementById('gameModal').style.display = 'block';
+            
+            const gameContent = document.getElementById('gameContent');
+            gameContent.innerHTML = `
+                <div class="cake-game" id="cakeGameArea">
+                    <div class="birthday-cake" id="birthdayCake">
+                        <div class="cake-layer cake-layer-1"></div>
+                        <div class="cake-layer cake-layer-2"></div>
+                        <div class="cake-layer cake-layer-3"></div>
+                        <div class="candle" style="top: 120px; left: 45%;"></div>
+                        <div class="candle" style="top: 120px; left: 55%;"></div>
+                        <div class="candle" style="top: 130px; left: 35%;"></div>
+                        <div class="candle" style="top: 130px; left: 65%;"></div>
+                        <div class="candle" style="top: 140px; left: 50%;"></div>
+                    </div>
+                </div>
+            `;
+            
+            cakeInterval = setInterval(() => {
+                cakeTimer--;
+                document.getElementById('gameStats').textContent = `Slices: ${cakeSlices}/${targetSlices} | Time: ${cakeTimer}s | Score: ${cakeScore}`;
+                
+                if (cakeTimer <= 0) {
+                    endCakeGame();
+                }
+            }, 1000);
+            
+            setupCakeInteraction();
+        }
+
+        function setupCakeInteraction() {
+            const cake = document.getElementById('birthdayCake');
+            let isDrawing = false;
+            let startX, startY;
+            
+            function getCakeCoordinates(event) {
+                const rect = cake.getBoundingClientRect();
+                let clientX, clientY;
+                
+                if (event.touches) {
+                    clientX = event.touches[0].clientX;
+                    clientY = event.touches[0].clientY;
+                } else {
+                    clientX = event.clientX;
+                    clientY = event.clientY;
+                }
+                
+                return {
+                    x: clientX - rect.left,
+                    y: clientY - rect.top
+                };
+            }
+            
+            function startCut(event) {
+                event.preventDefault();
+                if (cakeSlices >= targetSlices || cakeTimer <= 0) return;
+                
+                isDrawing = true;
+                const coords = getCakeCoordinates(event);
+                startX = coords.x;
+                startY = coords.y;
+            }
+            
+            function endCut(event) {
+                event.preventDefault();
+                if (!isDrawing || cakeSlices >= targetSlices || cakeTimer <= 0) return;
+                
+                isDrawing = false;
+                const coords = getCakeCoordinates(event);
+                const endX = coords.x;
+                const endY = coords.y;
+                
+                const distance = Math.sqrt(Math.pow(endX - startX, 2) + Math.pow(endY - startY, 2));
+                
+                if (distance > 40) { // Minimum cut length
+                    makeCut(startX, startY, endX, endY);
+                }
+            }
+            
+            // Mouse events
+            cake.addEventListener('mousedown', startCut);
+            cake.addEventListener('mouseup', endCut);
+            
+            // Touch events
+            cake.addEventListener('touchstart', startCut, { passive: false });
+            cake.addEventListener('touchend', endCut, { passive: false });
+            cake.addEventListener('touchmove', function(e) {
+                if (isDrawing) {
+                    e.preventDefault();
+                }
+            }, { passive: false });
+        }
+
+        function makeCut(startX, startY, endX, endY) {
+            const cake = document.getElementById('birthdayCake');
+            
+            // Create visual cut line
+            const cutLine = document.createElement('div');
+            cutLine.className = 'cut-line';
+            
+            const length = Math.sqrt(Math.pow(endX - startX, 2) + Math.pow(endY - startY, 2));
+            const angle = Math.atan2(endY - startY, endX - startX) * 180 / Math.PI;
+            
+            cutLine.style.width = length + 'px';
+            cutLine.style.left = startX + 'px';
+            cutLine.style.top = startY + 'px';
+            cutLine.style.transform = `rotate(${angle}deg)`;
+            cutLine.style.transformOrigin = '0 50%';
+            
+            cake.appendChild(cutLine);
+            
+            // Remove cut line after animation
+            setTimeout(() => {
+                if (cutLine.parentNode) {
+                    cutLine.remove();
+                }
+            }, 1000);
+            
+            // Add slice
+            cakeSlices++;
+            cakeScore += Math.floor(Math.random() * 20) + 10; // Random points between 10-29
+            
+            // Show wish popup
+            showWishPopup();
+            
+            // Create slice effect
+            createSliceEffect(startX, startY);
+            
+            // Update stats
+            document.getElementById('gameStats').textContent = `Slices: ${cakeSlices}/${targetSlices} | Time: ${cakeTimer}s | Score: ${cakeScore}`;
+            
+            // Check if game complete
+            if (cakeSlices >= targetSlices) {
+                setTimeout(() => endCakeGame(), 1000);
+            }
+            
+            createMiniConfetti();
+        }
+
+        function showWishPopup() {
+            const wish = birthdayWishes[Math.floor(Math.random() * birthdayWishes.length)];
+            const popup = document.createElement('div');
+            popup.className = 'wish-popup';
+            popup.textContent = wish;
+            popup.style.top = (Math.random() * 100 + 50) + 'px';
+            
+            document.getElementById('cakeGameArea').appendChild(popup);
+            
+            setTimeout(() => {
+                if (popup.parentNode) {
+                    popup.remove();
+                }
+            }, 2500);
+        }
+
+        function createSliceEffect(x, y) {
+            const slice = document.createElement('div');
+            slice.className = 'cake-slice';
+            slice.textContent = '🍰';
+            slice.style.position = 'absolute';
+            slice.style.left = x + 'px';
+            slice.style.top = y + 'px';
+            slice.style.fontSize = '22px';
+            slice.style.zIndex = '15';
+            
+            document.getElementById('cakeGameArea').appendChild(slice);
+            
+            setTimeout(() => {
+                if (slice.parentNode) {
+                    slice.remove();
+                }
+            }, 800);
+        }
+
+        function endCakeGame() {
+            if (cakeInterval) clearInterval(cakeInterval);
+            
+            const gameContent = document.getElementById('gameContent');
+            gameContent.innerHTML = `
+                <div class="game-over">
+                    <h3>🎉 Cake Master! 🎉</h3>
+                    <p style="font-size: clamp(16px, 4.5vw, 20px); color: #333; margin: 12px 0;">
+                        You cut <strong>${cakeSlices}</strong> slices and scored <strong>${cakeScore}</strong> points!
+                    </p>
+                    <p style="color: #666; margin-bottom: 15px;">
+                        ${cakeSlices >= targetSlices ? "Perfect! You cut the whole cake beautifully! 🎂✨" : 
+                          cakeSlices >= 5 ? "Great job! You're a natural cake cutter! 👏" : 
+                          "Every slice was made with love! 💕"}
+                    </p>
+                    <button class="play-again-btn" onclick="startCakeGame()">Cut Again 🎂</button>
+                    <button class="play-again-btn" onclick="exitGame()" style="background: linear-gradient(135deg, #ff6b6b, #ff5252);">Next 🎮</button>
+                </div>
+            `;
+        }
+
+        // Memory Game
+        function startMemoryGame() {
+            currentGame = 'memory';
+            memoryMatches = 0;
+            memoryMoves = 0;
+            memoryFlippedCards = [];
+            
+            document.getElementById('gameHeader').textContent = '🧠 Birthday Memory Challenge';
+            document.getElementById('gameStats').textContent = `Moves: ${memoryMoves} | Matches: ${memoryMatches}/8`;
+            document.getElementById('gameModal').style.display = 'block';
+            
+            const gameContent = document.getElementById('gameContent');
+            const emojis = ['🎂', '🎈', '🎁', '🎉', '🌟', '💖', '🎵', '✨'];
+            const gameEmojis = [...emojis, ...emojis].sort(() => Math.random() - 0.5);
+            
+            let memoryHtml = '<div class="memory-game">';
+            gameEmojis.forEach((emoji, index) => {
+                memoryHtml += `
+                    <div class="memory-card" data-emoji="${emoji}" data-index="${index}" onclick="flipCard(this)">
+                        <div class="card-front">?</div>
+                        <div class="card-back">${emoji}</div>
+                    </div>
+                `;
+            });
+            memoryHtml += '</div>';
+            
+            gameContent.innerHTML = memoryHtml;
+        }
+
+        function flipCard(card) {
+            if (card.classList.contains('flipped') || card.classList.contains('matched') || memoryFlippedCards.length >= 2) {
+                return;
+            }
+            
+            card.classList.add('flipped');
+            memoryFlippedCards.push(card);
+            
+            if (memoryFlippedCards.length === 2) {
+                memoryMoves++;
+                document.getElementById('gameStats').textContent = `Moves: ${memoryMoves} | Matches: ${memoryMatches}/8`;
+                
+                setTimeout(() => {
+                    if (memoryFlippedCards[0].dataset.emoji === memoryFlippedCards[1].dataset.emoji) {
+                        memoryFlippedCards.forEach(c => {
+                            c.classList.add('matched');
+                            c.classList.remove('flipped');
+                        });
+                        memoryMatches++;
+                        createMiniConfetti();
+                        
+                        if (memoryMatches === 8) {
+                            setTimeout(() => endMemoryGame(), 500);
+                        }
+                    } else {
+                        memoryFlippedCards.forEach(c => c.classList.remove('flipped'));
+                    }
+                    
+                    memoryFlippedCards = [];
+                    document.getElementById('gameStats').textContent = `Moves: ${memoryMoves} | Matches: ${memoryMatches}/8`;
+                }, 1000);
+            }
+        }
+
+        function endMemoryGame() {
+            const gameContent = document.getElementById('gameContent');
+            gameContent.innerHTML = `
+                <div class="game-over">
+                    <h3>🎉 Memory Master! 🎉</h3>
+                    <p style="font-size: clamp(16px, 4.5vw, 20px); color: #333; margin: 12px 0;">
+                        You completed the challenge in <strong>${memoryMoves}</strong> moves!
+                    </p>
+                    <p style="color: #666; margin-bottom: 15px;">
+                        ${memoryMoves <= 20 ? "Incredible memory! You're brilliant! 🧠✨" : 
+                          memoryMoves <= 30 ? "Excellent job! Your memory skills rock! 👏" : 
+                          "Fantastic! Every move brought you closer to victory! 💪"}
+                    </p>
+                    <button class="play-again-btn" onclick="startMemoryGame()">Play Again 🧠</button>
+                    <button class="play-again-btn" onclick="exitGame()" style="background: linear-gradient(135deg, #ff6b6b, #ff5252);">Next 🎮</button>
+                </div>
+            `;
+        }
+
+        // Quiz Game
+        const quizQuestions = [
+            {
+                question: "What makes birthdays extra special? 🎂",
+                options: ["Cake and friends!", "Just another day", "Nothing special", "Only presents"],
+                correct: 0
+            },
+            {
+                question: "What's the best way to celebrate Divya's birthday? 🎉",
+                options: ["Ignore it", "Send a quick text", "Plan something fun and memorable!", "Just say happy birthday"],
+                correct: 2
+            },
+            {
+                question: "What does a birthday represent? 🌟",
+                options: ["Getting older", "A new year of amazing adventures!", "More responsibilities", "Time passing"],
+                correct: 1
+            },
+            {
+                question: "What's the most important birthday ingredient? 💖",
+                options: ["Expensive gifts", "Love and friendship!", "Perfect decorations", "Fancy venue"],
+                correct: 1
+            },
+            {
+                question: "How should Divya feel on her birthday? 🥳",
+                options: ["Worried about aging", "Celebrated and loved!", "Stressed about the future", "Just normal"],
+                correct: 1
+            }
+        ];
+
+        function startQuizGame() {
+            currentGame = 'quiz';
+            quizScore = 0;
+            currentQuestion = 0;
+            
+            document.getElementById('gameHeader').textContent = '🎯 Fun Birthday Quiz';
+            document.getElementById('gameStats').textContent = `Question: ${currentQuestion + 1}/5 | Score: ${quizScore}`;
+            document.getElementById('gameModal').style.display = 'block';
+            
+            showQuizQuestion();
+        }
+
+        function showQuizQuestion() {
+            if (currentQuestion >= quizQuestions.length) {
+                endQuizGame();
+                return;
+            }
+            
+            const question = quizQuestions[currentQuestion];
+            const gameContent = document.getElementById('gameContent');
+            
+            let quizHtml = `
+                <div style="text-align: center; max-width: 450px; width: 100%;">
+                    <div style="font-size: clamp(16px, 4.5vw, 22px); margin-bottom: 25px; color: #333; font-weight: bold;">
+                        ${question.question}
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 12px;">
+            `;
+            
+            question.options.forEach((option, index) => {
+                quizHtml += `<button style="background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 14px 18px; border: none; border-radius: 22px; font-size: clamp(13px, 3.5vw, 15px); font-weight: bold; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 3px 12px rgba(0,0,0,0.2); min-height: 44px;" onclick="selectQuizAnswer(${index})">${option}</button>`;
+            });
+            
+            quizHtml += `
+                    </div>
+                </div>
+            `;
+            
+            gameContent.innerHTML = quizHtml;
+        }
+
+        function selectQuizAnswer(selectedIndex) {
+            const question = quizQuestions[currentQuestion];
+            const options = document.querySelectorAll('#gameContent button');
+            
+            options.forEach(btn => btn.style.pointerEvents = 'none');
+            
+            if (selectedIndex === question.correct) {
+                options[selectedIndex].style.background = 'linear-gradient(135deg, #4ecdc4, #45b7d1)';
+                quizScore += 20;
+                createMiniConfetti();
+            } else {
+                options[selectedIndex].style.background = 'linear-gradient(135deg, #ff6b6b, #ff5252)';
+                options[question.correct].style.background = 'linear-gradient(135deg, #4ecdc4, #45b7d1)';
+            }
+            
+            document.getElementById('gameStats').textContent = `Question: ${currentQuestion + 1}/5 | Score: ${quizScore}`;
+            
+            currentQuestion++;
+            
+            setTimeout(() => {
+                showQuizQuestion();
+            }, 2000);
+        }
+
+        function endQuizGame() {
+            const gameContent = document.getElementById('gameContent');
+            gameContent.innerHTML = `
+                <div class="game-over">
+                    <h3>🎉 Quiz Champion! 🎉</h3>
+                    <p style="font-size: clamp(16px, 4.5vw, 20px); color: #333; margin: 12px 0;">
+                        You scored <strong>${quizScore}</strong> out of 100 points!
+                    </p>
+                    <p style="color: #666; margin-bottom: 15px;">
+                        ${quizScore === 100 ? "Perfect score! You're a birthday expert! 🏆" : 
+                          quizScore >= 80 ? "Excellent! You know how to celebrate! 🌟" : 
+                          quizScore >= 60 ? "Great job! You understand what matters! 💝" : 
+                          "Wonderful effort! Every answer teaches us something! 📚"}
+                    </p>
+                    <button class="play-again-btn" onclick="startQuizGame()">Try Again 🎯</button>
+                    <button class="play-again-btn" onclick="exitGame()" style="background: linear-gradient(135deg, #ff6b6b, #ff5252);">Next 🎮</button>
+                </div>
+            `;
+        }
+
+        // Create birthday pops effect
+        function createBirthdayPops() {
+            const birthdayEmojis = ['🎉', '🎂', '🎈', '🎊', '🥳', '🎁', '🌟', '💖', '🎵', '✨'];
+            const screenWidth = window.innerWidth;
+            const screenHeight = window.innerHeight;
+            
+            for (let i = 0; i < 12; i++) {
+                setTimeout(() => {
+                    const pop = document.createElement('div');
+                    pop.className = 'birthday-pop';
+                    pop.textContent = birthdayEmojis[Math.floor(Math.random() * birthdayEmojis.length)];
+                    pop.style.left = (Math.random() * (screenWidth - 50)) + 'px';
+                    pop.style.top = (Math.random() * (screenHeight - 50)) + 'px';
+                    document.body.appendChild(pop);
+                    
+                    setTimeout(() => {
+                        if (pop.parentNode) {
+                            pop.remove();
+                        }
+                    }, 2000);
+                }, i * 150);
+            }
+        }
+
+        // Create confetti effect
+        function createConfetti() {
+            const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#96ceb4', '#feca57', '#ff9ff3'];
+            const screenWidth = window.innerWidth;
+            
+            for (let i = 0; i < 25; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = (Math.random() * screenWidth) + 'px';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.animationDelay = Math.random() * 2 + 's';
+                    confetti.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => {
+                        if (confetti.parentNode) {
+                            confetti.remove();
+                        }
+                    }, 4000);
+                }, i * 100);
+            }
+        }
+
+        // Mini confetti for feedback
+        function createMiniConfetti() {
+            const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#96ceb4', '#feca57', '#ff9ff3'];
+            const screenWidth = window.innerWidth;
+            
+            for (let i = 0; i < 10; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = (Math.random() * screenWidth) + 'px';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.animationDelay = Math.random() * 1 + 's';
+                    confetti.style.animationDuration = (Math.random() * 1.5 + 1.5) + 's';
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => {
+                        if (confetti.parentNode) {
+                            confetti.remove();
+                        }
+                    }, 2500);
+                }, i * 50);
+            }
+        }
+
+        // Feedback function
+        function showFeedback(loved) {
+            const responseDiv = document.getElementById('feedbackResponse');
+            if (loved) {
+                responseDiv.innerHTML = "Yay! 🎉 I'm so thrilled you loved the games, Divya! You deserve all the fun and joy in the world. Happy Birthday, wonderful friend! 💖✨";
+            } else {
+                responseDiv.innerHTML = "I'm so glad you had fun, Divya! 😊 What matters most is celebrating you and making you smile. Happy Birthday! 🎂💕";
+            }
+            responseDiv.style.display = 'block';
+            
+            createMiniConfetti();
+        }
+
+        // Go back to games function
+        function goBackToGames() {
+            document.getElementById('birthdayMessage').style.display = 'none';
+            document.getElementById('gamesSection').style.display = 'block';
+            document.getElementById('feedbackResponse').style.display = 'none';
+            
+            const gamesSection = document.getElementById('gamesSection');
+            gamesSection.style.animation = 'messageReveal 0.8s ease-out';
+        }
+
+        // Go back function
+        function goBack() {
+            if (cakeInterval) clearInterval(cakeInterval);
+            
+            document.getElementById('birthdayMessage').style.display = 'none';
+            document.getElementById('gamesSection').style.display = 'none';
+            document.getElementById('gameModal').style.display = 'none';
+            document.getElementById('giftBox').style.display = 'block';
+            document.getElementById('feedbackResponse').style.display = 'none';
+            
+            resetAllGames();
+            
+            const giftBox = document.getElementById('giftBox');
+            giftBox.style.animation = 'none';
+            setTimeout(() => {
+                giftBox.style.animation = 'giftPulse 3s ease-in-out infinite';
+            }, 100);
+        }
+
+        // Prevent context menu on long press
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+        });
+    </script>
+</body>
+</html>
